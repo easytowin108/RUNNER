@@ -395,11 +395,11 @@
         </div>
         
         <div class="rule-guide">
-            <i class="fas fa-info-circle"></i> <strong>Username Type : @USER_1234</strong><br>
-            • Must start with <strong style="color:#fbbf24;">@</strong> (e.g., @user_1234)<br>
+            <i class="fas fa-info-circle"></i> <strong>Username Type : @rudra_108</strong><br>
+            • Must start with <strong style="color:#fbbf24;">@</strong> (e.g., @rudra_108)<br>
             • Only letters, numbers, underscore _ <br>
             • Length: 5–20 characters (excluding @)<br>
-            • Example: <code style="background:#00000060; padding:2px 6px; border-radius:12px;">@john_123</code><br>           
+            • Example: <code style="background:#00000060; padding:2px 6px; border-radius:12px;">@rudra_108</code><br>           
             • once Username  <strong>permanent</strong><br>
            
         </div>
@@ -512,7 +512,7 @@
         if(!username.startsWith("@")) return false;
         let core = username.substring(1);
         if(core.length < 4 || core.length > 20) return false;
-        const regex = /^[a-zA-Z0-9_]+$/;
+        const regex = /^[a-z0-9_]+$/;
         return regex.test(core);
     }
     
@@ -851,4 +851,4 @@
     setInterval(checkAppStatus, 3000);
 </script>
 </body>
-  </html>
+</html>
